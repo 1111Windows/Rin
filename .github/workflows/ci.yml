@@ -3,6 +3,7 @@ name: CI
 on:
   push:
     branches:
+      - patch-1
       - main
       - trunk
   pull_request:
