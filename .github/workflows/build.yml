@@ -4,6 +4,7 @@ name: Build
 on:
   push:
     branches:
+      - patch-1
       - main
       - master
       - trunk
